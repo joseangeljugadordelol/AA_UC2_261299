@@ -6,7 +6,9 @@ package main;
 
 import java.util.Scanner;
 import static mx.itson.burbuja.Burbuja.selectionburg;
+import static mx.itson.insercion.Insercion.insertionInsercion;
 import static mx.itson.ordenamientoporseleccion.Ordenamiento.selectionSort;
+
 
 /**
  *
@@ -16,7 +18,7 @@ public class main {
     public static void main(String[] args) {
        
       
-        System.out.println("ingrese un numero 1.burbuja, 2.ordenamiento");
+        System.out.println("ingrese un numero 1.burbuja, 2.ordenamiento, 3.insercion");
             Scanner scanner = new Scanner(System.in);
             int opcion = scanner.nextInt();
             
@@ -31,6 +33,18 @@ public class main {
                         
                         int[] arr = {7, 3, 64, 23, 10, 12};
                         selectionSort(arr);
+                        
+                        break;
+                    case 3:
+                        
+                        int[] arre = {7, 3, 64, 23, 10, 12};
+                        insertionInsercion(arre);
+                        
+                       
+
+                        
+                        
+                        
                         
                         break;
                     default:
